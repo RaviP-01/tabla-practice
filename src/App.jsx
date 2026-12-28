@@ -26,7 +26,9 @@ export default function App() {
     playBol(BEATS[current]);
   }, [current, isPlaying]);
   return (
-    <>
+    <main className="app">
+      <h1>Table Practice</h1>
+      <p> Teentaal, 16 beats</p>
       <button onClick={() => setIsPlaying((p) => !p)}>
         {isPlaying ? "Stop" : "Start"}
       </button>
@@ -40,6 +42,6 @@ export default function App() {
           </div>
         ))}
       </div>
-    </>
+    </main>
   );
 }
