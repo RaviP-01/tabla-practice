@@ -13,4 +13,4 @@ A browser practice tool for teentaal, a 16-beat tabla cycle.
 React, Vite, Bun
 
 ## Why I built it
-(two sentences in your own words)
+I'm learning Tabla at my own pace, and as a software engineer, I thought a personal project that could help me with both Tabla and CS could be useful.
