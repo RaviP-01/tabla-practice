@@ -1,0 +1,3 @@
+.grid { display: grid; grid-template-columns: repeat(4, 80px); gap: 8px; }
+.beat { padding: 20px; text-align: center; border: 1px solid gray; }
+.active { background: orange; color: black; }
