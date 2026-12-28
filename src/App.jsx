@@ -27,12 +27,12 @@ export default function App() {
   }, [current, isPlaying]);
   return (
     <main className="app">
-      <h1>Table Practice</h1>
+      <h1>Tabla Practice</h1>
       <p> Teentaal, 16 beats</p>
       <button onClick={() => setIsPlaying((p) => !p)}>
         {isPlaying ? "Stop" : "Start"}
       </button>
-      <input type="range" min="40" max="500" value={bpm}
+      <input type="range" min="40" max="240" value={bpm}
         onChange={(e) => setBpm(Number(e.target.value))}/>
       <span>{bpm} BPM</span>
       <div className="grid">
