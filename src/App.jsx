@@ -1,5 +1,6 @@
 import "./App.css"
 import { useState, useEffect } from "react";
+import {playBol} from "./sound";
 
 const BEATS = [
   "Dha", "Dhin", "Dhin", "Dha",
@@ -20,12 +21,16 @@ export default function App() {
     }, 60000 / bpm);
     return () => clearInterval(id);
   }, [isPlaying, bpm]);
+  useEffect(() => {
+    if (!isPlaying) return;
+    playBol(BEATS[current]);
+  }, [current, isPlaying]);
   return (
     <>
       <button onClick={() => setIsPlaying((p) => !p)}>
         {isPlaying ? "Stop" : "Start"}
       </button>
-      <input type="range" min="40" max="240" value={bpm}
+      <input type="range" min="40" max="500" value={bpm}
         onChange={(e) => setBpm(Number(e.target.value))}/>
       <span>{bpm} BPM</span>
       <div className="grid">
