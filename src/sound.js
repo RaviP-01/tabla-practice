@@ -12,8 +12,12 @@ function tone(freq, length, volume) {
 }
 export function playBol(bol) {
     if (!ctx) ctx = new AudioContext();
-    if (bol === "Tin") tone(400, 0.15, 0.3);
-    if (bol === "Ta") tone(450, 0.15, 0.3);
+    if (bol === "Tin") tone(450, 0.15, 0.3);
+    if (bol === "Ta" || bol == "Na") tone(400, 0.15, 0.3);
     if (bol === "Dha") tone(200, 0.15, 0.3);
     if (bol === "Dhin") tone(250, 0.15, 0.3);
+    if (bol === "Pause") tone(0, 0.15, 0);
+    if (bol === "Ghe") tone(150, 0.15, 0.3);
+    if (bol === "Ti") tone(300, 0.15, 0.3);
+    
 }

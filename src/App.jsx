@@ -3,12 +3,19 @@ import { useState, useEffect, useRef } from "react";
 import {playBol} from "./sound";
 import { saveSession, loadSessions } from "./api";
 
+//Teentaal
 const BEATS = [
   "Dha", "Dhin", "Dhin", "Dha",
   "Dha", "Dhin", "Dhin", "Dha",
   "Dha", "Tin", "Tin", "Ta",
   "Ta", "Dhin", "Dhin", "Dha",
 ];
+
+// Kherwa taal
+// const BEATS = [
+//   "Ghe", "Ti", "Na", "Na",
+//   "Pause", "Ti", "Dha", "Na",
+// ];
 
 
 export default function App() {
@@ -60,9 +67,6 @@ export default function App() {
       <input type="range" min="40" max="240" value={bpm}
         onChange={(e) => setBpm(Number(e.target.value))}/>
       <span>{bpm} BPM</span>
-      {sessions.map((s) => (
-        <div key={s.id}>{s.bpm} BPM</div>
-      ))}
       <div className="grid">
         {BEATS.map((bol, i) => (
           <div key={i} className={`beat ${i === current ? "active" : "beats"}`}>
